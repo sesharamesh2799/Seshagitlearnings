@@ -1,2 +1,11 @@
+<<<<<<< HEAD
 Hey, I'm not intesting the data in this file(bug is fixed).
 Hello master, your are the main for this project.
+=======
+Hey, I'm intesting the data in this file.
+Hello master, your are the main for this project.
+
+
+
+i am fixing this bug.
+>>>>>>> bug_fix_srk
